@@ -1,3 +1,4 @@
+
 # ADR-000: Template
 
 ## Context
