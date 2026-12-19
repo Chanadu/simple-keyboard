@@ -1,4 +1,4 @@
-# ADR-000: Battery Charging
+# ADR-009: Battery Charging
 
 ## Context
 

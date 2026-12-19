@@ -23,3 +23,4 @@ fully operational
 hot-swappable switches
 dedicated number row
 custom pcb and firmware
+knob / volume control
