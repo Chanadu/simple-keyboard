@@ -1,4 +1,4 @@
-# ADR-001: Design Critera
+# ADR-001: Design Criteria
 
 ## Context
 
