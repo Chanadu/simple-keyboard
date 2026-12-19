@@ -22,7 +22,7 @@ the layout of the keys of the keyboard
 
 ## Decision
 
-sofly v2
+sofle v2
 
 ## Rationale
 
