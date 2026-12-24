@@ -1,42 +1,23 @@
-Category,Component,MPN,Manufacturer,Footprint,Qty,Unit Cost,Supplier,Supplier PN,Datasheet,Status,Notes
-PCB,RF Module,MDBT50Q-P1MV2,Raytac,SMD-61P,2,7.9251,JLCPCB,C5119772,https://www.raytac.com/product/ins.php?index_id=47,Selected,Economy PCBA; X-ray required; pre-order; estimated 9-day lead time
-PCB,Battery Charger,BQ24079TRGTT,Texas Instruments,VQFN-16-EP(3x3),2,1.7749,JLCPCB,C2864659,https://www.ti.com/lit/ds/symlink/bq24072t.pdf,Selected,4.1 V onboard. Six-piece preorder minimum. See 002 for timer and source limits.
-PCB,Power Switch,SSSS211603,Alps Alpine,SMD 9x3.5mm,2,0.5332,JLCPCB,C125040,https://tech.alpsalpine.com/e/products/detail/SSSS211603/,Selected,Extended; Economy PCBA; SPDT; 300mA at 6V DC; 1.5N detent; recessed actuator
-PCB,USB-C Connector,TYPE-C-31-M-12,Korean Hroparts Elec,USB-C-16P Hybrid,2,0.1860,JLCPCB,C165948,https://en.krhro.com/Product-Details/726.html,Selected,Extended; Economy PCBA; USB 2.0; top mount; 4 through-hole shell anchors
-PCB,Battery Connector,S2B-PH-SM4-TB(LF)(SN),JST,JST PH horizontal SMD 2mm,2,0.2025,JLCPCB,C295747,https://jlcpcb.com/partdetail/C295747,Selected,Replaces GH. Meter mating polarity before PCB routing.
-PCB,Switch Diode,BAT54WS,MSKSEMI,SOD-323,58,0.0119,JLCPCB,C17702994,https://datasheet.lcsc.com/lcsc/2309271035_MSKSEMI-BAT54WS_C17702994.pdf,Selected,Extended; Schottky diode; 320mV maximum Vf at 1mA and 25°C; 90mV logic LOW margin at 3.0V REG0; 29 per half; full-temperature performance not guaranteed
-PCB,USB ESD Protection,ESD5344D-10/TR,Will Semiconductor,DFN2510-10L,2,0.0499,JLCPCB,C239666,https://www.omnivision-group.com/files/pd/file/ESD5344D_-_Rev_1.7.pdf,Selected,Extended; Economy PCBA; four channels; 5V standoff; IEC 61000-4-2 ±20kV air and contact; no external VCC required
-PCB,USB VBUS TVS,SMAJ6.0A,Shandong Jingdao Microelectronics,DO-214AC(SMA),2,0.0335,JLCPCB,C353434,https://atta.szlcsc.com/upload/public/pdf/source/20210827/DD62B043F0D6E1D0A3D3FC74C84AF1DE.pdf,Selected,Economy PCBA; 6V standoff; 400W peak pulse power; 10.3V maximum clamp; transient suppression only; requires prototype validation
-PCB,PCB,,,2-layer FR4 1.6mm,2,,JLCPCB,,,Pending,Quote after routing. Confirm assembly orientation per half and RF constraints.
-PCB,Indicator LED,MHT196RGBCT,MEIHUA,SMD-4P(1.6x0.8mm),8,0.0971,JLCPCB,C7470856,https://jlcpcb.com/partdetail/MEIHUA-MHT196RGBCT/C7470856,Candidate,Per half 1 full RGB status and 3 green-only battery segments. Leave R and B pads isolated on battery positions. Regulated VDD common anodes. Verify visibility at low VDD.
-PCB,ISET,0603WAF1501T5E,UNI-ROYAL,0603,2,0.0015,JLCPCB,C22843,https://jlcpcb.com/partdetail/C22843,Candidate,1%. 1.5k nominal 593mA
-PCB,68k resistors,0603WAF6802T5E,UNI-ROYAL,0603,4,0.0016,JLCPCB,C23231,https://jlcpcb.com/partdetail/C23231,Candidate,Per half 1 TMR A in series with 2.7k and 1 eFuse ILIM to ground. 1%.
-PCB,TMR B,0603WAF2701T5E,UNI-ROYAL,0603,2,0.0016,JLCPCB,C13167,https://jlcpcb.com/partdetail/C13167,Candidate,1%. 2.7k
-PCB,TS R6,0603WAF3302T5E,UNI-ROYAL,0603,2,0.0017,JLCPCB,C4216,https://jlcpcb.com/partdetail/C4216,Candidate,1%. 33k from IN to divider
-PCB,100k resistors,0603WAF1003T5E,UNI-ROYAL,0603,6,0.0020,JLCPCB,C25803,https://jlcpcb.com/partdetail/C25803,Candidate,Per half 1 TS R8 and 2 charger EN pull-downs. 1%.
-PCB,Charger IN,CL10A475KO8NNNC,Samsung Electro-Mechanics,0603,2,0.0136,JLCPCB,C19666,https://jlcpcb.com/partdetail/C19666,Candidate,4.7uF 16V X5R. Check effective capacitance and VBUS inrush.
-PCB,USB input overvoltage cutoff,TPS25940ARVCR,Texas Instruments,WQFN-20-EP 3x4mm,2,2.1185,JLCPCB,C2653873,https://jlcpcb.com/partdetail/C2653873,Candidate,"See 016. Check early cutoff, restart and transient overshoot before release."
-PCB,CC sense lower,0603WAF2200T5E,UNI-ROYAL,0603,4,0.0016,JLCPCB,C22962,https://jlcpcb.com/partdetail/C22962,Candidate,220 ohm 1% below each 5.1k Rd. SAADC at midpoint. See 016 for release limits.
-PCB,eFuse capacitors,0603B103K500NT,Fenghua,0603,4,0.0039,JLCPCB,C57112,https://jlcpcb.com/partdetail/C57112,Candidate,10nF 50V X7R 10%. One IN and one dVdt per half. Check hot plug and inrush.
-PCB,USB data series,0603WAF270JT5E,UNI-ROYAL,0603,4,0.0017,JLCPCB,C25190,https://jlcpcb.com/partdetail/C25190,Candidate,27 ohm R30 R31 per module drawing.
-PCB,2k resistors,0603WAF2001T5E,UNI-ROYAL,0603,14,0.0016,JLCPCB,C22975,https://jlcpcb.com/partdetail/C22975,Candidate,Per half 1 ILIM and 6 LED channels. 1% 0603.
-PCB,TS R7,0603WAF2702T5E,UNI-ROYAL,0603,2,0.0018,JLCPCB,C22967,https://jlcpcb.com/partdetail/C22967,Candidate,Basic. 27k 1% across the NTC. See 002.
-PCB,22k resistors,0603WAF2202T5E,UNI-ROYAL,0603,2,0.0020,JLCPCB,C31850,https://jlcpcb.com/partdetail/C31850,Candidate,One 1% OVP upper per half.
-PCB,5.1k resistors,0603WAF5101T5E,UNI-ROYAL,0603,6,0.0015,JLCPCB,C23186,https://jlcpcb.com/partdetail/C23186,Candidate,Per half 1 OVP lower and 2 split Rd upper arms. 1%.
-PCB,10uF bypass capacitors,CL10A106KP8NNNC,Samsung Electro-Mechanics,0603,14,0.0106,JLCPCB,C19702,https://jlcpcb.com/partdetail/C19702,Candidate,"Per half 2 BAT, 2 OUT and 3 module capacitors. Check DC bias and USB inrush."
-Manual and receiver,Battery,125054,Liter Energy Battery,LiPo 54x50x12mm,2,9.99,Amazon,B09FSYGKDB,https://m.media-amazon.com/images/I/61NnWNZ2rEL._AC_SX679_.jpg,Selected,1S 4000mAh PCM PH 2-pin. Confirm capacity from PCB termination to system cutoff. https://www.amazon.com/dp/B09FSYGKDB
-Manual and receiver,MX Hot-Swap Socket,KS-2P02B01-01-a,Gateron,MX Hotswap SMD,58,0.08,Gateron,,https://gateron.com/u_file/2311/22/file/GATERONUpgradeHot-swapPCB20Socket-KS-2P02B01-01-a.pdf,Selected,Hot-Swap 2.0; manual soldering on PCB underside; 50000 rated mechanical cycles; reinforced construction; purchase 70 for $5.60; 12 spares; verify manufacturer land pattern
-Manual and receiver,Rotary Encoder,PEC11R-4215F-S0024,Bourns,Vertical THT 6mm D,2,2.95,DigiKey,PEC11R-4215F-S0024,https://www.digikey.com/en/products/detail/bourns-inc/PEC11R-4215F-S0024/4499665,Candidate,Hand fit. Use Bourns drawing. Separate GPIO for push.
-Manual and receiver,USB Dongle,NRF52840-DONGLE,Nordic Semiconductor,PCA10059 USB-A,1,11.02,DigiKey,NRF52840-DONGLE,https://www.digikey.com/en/products/detail/nordic-semiconductor-asa/NRF52840-DONGLE/9491124,Candidate,BLE central for two links plus USB HID. Preserve DFU.
-Manual and receiver,Pack temperature sensor,MF52D 103F3435-100,Nanjing Shiheng Elec,Wired,2,0.1201,JLCPCB,C394023,https://jlcpcb.com/partdetail/C394023,Candidate,10k 1% B25/85 3435K. Insulate and secure against pouch. Check Wave assembly cost and lead reach. Request attached leads during PCBA. Secure to pouch manually.
-Manual and receiver,Switches,Owned,,MX mechanical,58,0,On hand,,,Owned,Check spare inventory and profile before plate release.
-Manual and receiver,Standard keycaps,Owned,,MX 1u,56,0,On hand,,,Owned,Check spare inventory and profile before plate release.
-Manual and receiver,Thumb keycaps,Owned,,MX 1.5u,2,0,On hand,,,Owned,Check spare inventory and profile before plate release.
-Manual and receiver,SWD header,FTSH-105-01-L-DV-K,Samtec,2x5 1.27mm SMT,2,1.37,DigiKey,FTSH-105-01-L-DV-K,https://www.digikey.com/en/products/detail/samtec-inc/FTSH-105-01-L-DV-K/1875039,Candidate,Hand solder. Mark pin 1. Check cable orientation and pin 7 keying. VTref to regulated VDD.
-Mechanical,Rotary Encoder Knob,PETG,Custom,"6mm D, OD 16mm",2,,Local print,,,Candidate,Test rotation and full click travel.
-Mechanical,Case,PETG,Custom,Bottom shell with posts and tray,2,,Local print,,,Candidate,Five integral tapped posts per half. 22mm from plate underside to battery floor. See 018.
-Mechanical,Switch Plate,PETG,Custom,1.5mm at clips,2,,Local print,,,Candidate,Print test coupon for MX clips and encoder. Add ribs outside switch and component keepouts.
-Mechanical,Screws,50M020040P006B,Essentra,M2 x 4mm nylon,10,0.116,DigiKey,50M020040P006B,https://www.digikey.com/en/products/detail/essentra-components/50M020040P006B/26885943,Candidate,Five per half into pre-threaded printed bosses. Verify printed coupon and retention.
-Mechanical,Battery Insulation,PETG,Custom,Removable 1mm shield,2,,Local print,,,Candidate,Support from shell. Verify flex and clearance. No clamping force on pack.
-Mechanical,Rubber Feet,550,Adafruit,8 x 4mm,8,0.2375,DigiKey,550,https://www.digikey.com/en/products/detail/adafruit-industries-llc/550/26735448,Candidate,Two four-packs. Special order. Allow screw and pocket clearance.
-Tools,Dedicated SWD programmer,MCU-LINK,NXP,External CMSIS-DAP probe,1,16.65,DigiKey,MCU-LINK,https://www.digikey.com/en/products/detail/nxp-usa-inc/MCU-LINK/13536147,Selected,Reusable. Includes SWD ribbon. Requires host Micro-B data cable and separately powered target.
+Group,Part,MPN,Qty,Est Unit USD,Supplier,Supplier PN,Notes
+PCB,Reversible PCB,,5,,JLCPCB,,"2-layer FR4, 1.6 mm. Order 5 bare boards and assemble Face A on 2."
+Factory SMT,Power switch,SSSS811101,2,0.1502,JLCPCB,C109335,Face A. Verify that switching off isolates the pack during USB power.
+Factory SMT,JST-PH battery connector,S2B-PH-SM4-TB(LF)(SN),2,0.2135,JLCPCB,C295747,2 mm right-angle SMD. Check plug polarity. Price estimate.
+Factory SMT,1N4148WS switch diode,1N4148WS,58,0.0097,JLCPCB,C2128,29 per half. Check scan margin before fabrication.
+Factory SMT,Green battery LED,KT-0805G,6,0.0164,JLCPCB,C2297,"0805, 3 per half."
+Factory SMT,RGB status LED,AAA3528LSEEZGKQBKS,2,0.98,JLCPCB,C5547384,"Common anode, 1 per half. Price estimate."
+Factory SMT,470 ohm resistor,0805W8F4700T5E,8,0.01,JLCPCB,C17710,"0805, 1%. Battery LEDs and RGB red. Price estimate."
+Factory SMT,330 ohm resistor,0805W8F3300T5E,4,0.01,JLCPCB,C17630,"0805, 1%. RGB green and blue. Price estimate."
+Parts,SuperMini nRF52840 Pro Micro,,2,6.995,Amazon,,"AITRIP loose-header two-pack. Verify 4.2 V charger, pinout and USB power selection before connecting pack."
+Parts,1200 mAh LiPo battery,258,2,9.95,DigiKey,1528-1838-ND,Protected 1S pouch with JST-PH plug. Ground shipping.
+Parts,MX hot-swap socket,KS-2P02B01-01-a,70,0.08,Gateron,,"58 used, 12 spares. Hand solder on the underside."
+Parts,Rotary encoder,EN11-HSM1AF15,2,4.42,DigiKey,987-1188-ND,"Hand solder. 6 mm D-shaft, knob separate."
+Parts,USB receiver,NRF52840-DONGLE,1,11.02,DigiKey,NRF52840-DONGLE,"PCA10059, USB-A. Keep factory DFU. Candidate."
+Mechanical,M2 x 6 mm nylon screw,50M020040P006B,10,0.116,DigiKey,50M020040P006B,5 per half. Candidate.
+Mechanical,Rubber foot,550,8,0.2375,DigiKey,550,8 x 4 mm. Order two 4-packs. Special order. Candidate.
+On hand,MX switches,,58,0,On hand,,
+On hand,MX 1u keycaps,,56,0,On hand,,
+On hand,MX 1.5u thumb keycaps,,2,0,On hand,,
+Mechanical,Battery shield and tray,,2,,Local print,,Print one PETG set per half.
+Mechanical,Encoder knob,,2,,Local print,,"Print in PETG, 16 mm diameter with 6 mm D bore."
+Mechanical,Case shell,,2,,Local print,,Print handed PETG shells.
+Mechanical,Switch plate,,2,,Local print,,"Print handed plates, 1.5 mm at clips."

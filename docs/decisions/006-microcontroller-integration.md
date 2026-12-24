@@ -8,16 +8,13 @@ what kind of microcontroller to get, and how like built out should it be
 
 - bare MCU
     - thats alot of work with the antenna and all taht
-- full dev kit
-    - feels like it skips somme of hte fun part
-    - less programmable
-    - more expensive
+- rf module
+    - this is what i wouldve have chosen to keep in the "fun parts"
 
 ## Decision
 
-RF Module
+full dev kit
 
 ## Rationale
 
-has the antenna built in
-still have alot of hardware control
+its so much less expensvie and simplifies charging
