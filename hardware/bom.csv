@@ -1,19 +1,19 @@
 Group,Part,MPN,Qty,Est Unit USD,Supplier,Supplier PN,Notes
-PCB,Reversible PCB,,5,,JLCPCB,,"2-layer FR4, 1.6 mm. Order 5 bare boards and assemble Face A on 2."
-Factory SMT,Power switch,SSSS811101,2,0.1502,JLCPCB,C109335,Face A. Verify that switching off isolates the pack during USB power.
-Factory SMT,JST-PH battery connector,S2B-PH-SM4-TB(LF)(SN),2,0.2135,JLCPCB,C295747,2 mm right-angle SMD. Check plug polarity. Price estimate.
-Factory SMT,1N4148WS switch diode,1N4148WS,58,0.0097,JLCPCB,C2128,29 per half. Check scan margin before fabrication.
+PCB,Reversible PCB,,5,,JLCPCB,,"2-layer FR4, 1.6 mm. Assemble Face A on 2 boards."
+Factory SMT,Power switch,SSSS811101,2,0.1502,JLCPCB,C109335,Face A.
+Factory SMT,JST-PH battery connector,S2B-PH-SM4-TB(LF)(SN),2,0.2135,JLCPCB,C295747,2 mm right-angle SMD.
+Factory SMT,1N4148WS switch diode,1N4148WS,58,0.0097,JLCPCB,C2128,29 per half.
 Factory SMT,Green battery LED,KT-0805G,6,0.0164,JLCPCB,C2297,"0805, 3 per half."
-Factory SMT,RGB status LED,AAA3528LSEEZGKQBKS,2,0.98,JLCPCB,C5547384,"Common anode, 1 per half. Price estimate."
-Factory SMT,470 ohm resistor,0805W8F4700T5E,8,0.01,JLCPCB,C17710,"0805, 1%. Battery LEDs and RGB red. Price estimate."
-Factory SMT,330 ohm resistor,0805W8F3300T5E,4,0.01,JLCPCB,C17630,"0805, 1%. RGB green and blue. Price estimate."
-Parts,SuperMini nRF52840 Pro Micro,,2,6.995,Amazon,,"AITRIP loose-header two-pack. Verify 4.2 V charger, pinout and USB power selection before connecting pack."
+Factory SMT,RGB status LED,AAA3528LSEEZGKQBKS,2,0.98,JLCPCB,C5547384,"Common anode, 1 per half."
+Factory SMT,470 ohm resistor,0805W8F4700T5E,8,0.01,JLCPCB,C17710,"0805, 1%. Battery LEDs and RGB red."
+Factory SMT,330 ohm resistor,0805W8F3300T5E,4,0.01,JLCPCB,C17630,"0805, 1%. RGB green and blue."
+Parts,Teyleten Robot Pro Micro nRF52840,,2,5.663333,Amazon,B0CYLNZ6V4,"$16.99 for 3 with loose headers. One spare."
 Parts,1200 mAh LiPo battery,258,2,9.95,DigiKey,1528-1838-ND,Protected 1S pouch with JST-PH plug. Ground shipping.
 Parts,MX hot-swap socket,KS-2P02B01-01-a,70,0.08,Gateron,,"58 used, 12 spares. Hand solder on the underside."
 Parts,Rotary encoder,EN11-HSM1AF15,2,4.42,DigiKey,987-1188-ND,"Hand solder. 6 mm D-shaft, knob separate."
-Parts,USB receiver,NRF52840-DONGLE,1,11.02,DigiKey,NRF52840-DONGLE,"PCA10059, USB-A. Keep factory DFU. Candidate."
-Mechanical,M2 x 6 mm nylon screw,50M020040P006B,10,0.116,DigiKey,50M020040P006B,5 per half. Candidate.
-Mechanical,Rubber foot,550,8,0.2375,DigiKey,550,8 x 4 mm. Order two 4-packs. Special order. Candidate.
+Parts,USB receiver,NRF52840-DONGLE,1,11.02,DigiKey,NRF52840-DONGLE,"PCA10059, USB-A."
+Mechanical,M2 x 6 mm nylon screw,50M020040P006B,10,0.116,DigiKey,50M020040P006B,5 per half.
+Mechanical,Rubber foot,550,8,0.2375,DigiKey,550,8 x 4 mm. Two 4-packs (special order).
 On hand,MX switches,,58,0,On hand,,
 On hand,MX 1u keycaps,,56,0,On hand,,
 On hand,MX 1.5u thumb keycaps,,2,0,On hand,,

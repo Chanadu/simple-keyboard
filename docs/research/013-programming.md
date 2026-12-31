@@ -12,8 +12,8 @@ how to flash both halves and the receiver
 
 ## Decision
 
-use the SuperMini usb bootloader if it has one. keep factory usb DFU on the receiver.
+Use the Teyleten boards' USB bootloader if one is installed. Keep factory USB DFU on the Nordic receiver.
 
 ## Rationale
 
-Use the onboard USB ports for routine updates. Verify that USB powers each SuperMini with the battery switch off and that the switch isolates the pack from the charger in that position.
+Use the spare Teyleten board to try a USB flash and locate the SWD pads for recovery. On each assembled half, test whether USB powers the controller with the battery switch off. With USB connected, check whether the pack is isolated or still charges in that position.

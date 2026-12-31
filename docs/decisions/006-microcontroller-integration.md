@@ -13,7 +13,7 @@ what kind of microcontroller to get, and how like built out should it be
 
 ## Decision
 
-full dev kit
+Full dev board on each half. See the [controller research](../research/001-microcontroller.md) for the selected board.
 
 ## Rationale
 
