@@ -14,6 +14,7 @@ Parts,Rotary encoder,EN11-HSM1AF15,2,4.42,DigiKey,987-1188-ND,"Hand solder. 6 mm
 Parts,USB receiver,NRF52840-DONGLE,1,11.02,DigiKey,NRF52840-DONGLE,"PCA10059, USB-A."
 Mechanical,M2 x 6 mm nylon screw,50M020040P006B,10,0.116,DigiKey,50M020040P006B,5 per half.
 Mechanical,Rubber foot,550,8,0.2375,DigiKey,550,8 x 4 mm. Two 4-packs (special order).
+Factory SMT,Reset button,TS-1187A-B-A-B,2,0.02,JLCPCB,C318884,"Normally open momentary switch."
 On hand,MX switches,,58,0,On hand,,
 On hand,MX 1u keycaps,,56,0,On hand,,
 On hand,MX 1.5u thumb keycaps,,2,0,On hand,,
